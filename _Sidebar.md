@@ -7,9 +7,8 @@
 * [Industry Standards](Industry-Standards)
 * [Best Practices](Best-Practices)
 
-### Repository Assignments
+### Repository Activities
 
-* [0-0 Activity Title](0-0_Activity_Title)
 * [1-0 Activity Title](1-0_Activity_Title)
 * [2-0 Activity Title](2-0_Activity_Title)
 * [3-0 Activity Title](3-0_Activity_Title)
@@ -21,5 +20,5 @@
 
 ### Help & Support
 
-* [Academic Support](Academic-Support)
-* [Technical Support](Technical-Support)
+* [Student Support](Support-Student)
+* [Faculty Support](Support-Faculty)
