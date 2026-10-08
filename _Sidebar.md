@@ -1,12 +1,6 @@
 <!-- markdownlint-disable-file MD041 -->
 ## CS-000 Repository Wiki
 
-### Common Repository Resources
-
-* [Tech Stack](Tech-Stack)
-* [Industry Standards](Industry-Standards)
-* [Best Practices](Best-Practices)
-
 ### Repository Activities
 
 * [1-0 Activity Title](1-0_Activity_Title)
@@ -17,6 +11,12 @@
 * [6-0 Activity Title](6-0_Activity_Title)
 * [7-0 Activity Title](7-0_Activity_Title)
 * [8-0 Activity Title](8-0_Activity_Title)
+
+### Repository Resources
+
+* [Tech Stack](Tech-Stack)
+* [Industry Standards](Industry-Standards)
+* [Best Practices](Best-Practices)
 
 ### Help & Support
 
