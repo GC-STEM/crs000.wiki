@@ -1,24 +1,23 @@
 <!-- markdownlint-disable-file MD041 -->
+## CS-000 Repository Wiki
 
-## {{CS-000}} Course Wiki
-
-### Common Course Resources
+### Common Repository Resources
 
 * [Tech Stack](Tech-Stack)
 * [Industry Standards](Industry-Standards)
 * [Best Practices](Best-Practices)
 
-### Learning Module Resources
+### Repository Assignments
 
-* [Start Here](Start-Here)
-* [Module One](Module-1)
-* [Module Two](Module-2)
-* [Module Three](Module-3)
-* [Module Four](Module-4)
-* [Module Five](Module-5)
-* [Module Six](Module-6)
-* [Module Seven](Module-7)
-* [Module Eight](Module-8)
+* [0-0 Activity Title](0-0_Activity_Title)
+* [1-0 Activity Title](1-0_Activity_Title)
+* [2-0 Activity Title](2-0_Activity_Title)
+* [3-0 Activity Title](3-0_Activity_Title)
+* [4-0 Activity Title](4-0_Activity_Title)
+* [5-0 Activity Title](5-0_Activity_Title)
+* [6-0 Activity Title](6-0_Activity_Title)
+* [7-0 Activity Title](7-0_Activity_Title)
+* [8-0 Activity Title](8-0_Activity_Title)
 
 ### Help & Support
 
