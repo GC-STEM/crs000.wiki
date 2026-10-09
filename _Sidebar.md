@@ -3,7 +3,7 @@
 
 ### Repository Activities
 
-* [1-0 Activity Title](1-0_Activity_Title)
+* [1-1 Setup Tasks](1-1_Setup_Tasks)
 * [2-0 Activity Title](2-0_Activity_Title)
 * [3-0 Activity Title](3-0_Activity_Title)
 * [4-0 Activity Title](4-0_Activity_Title)
@@ -15,8 +15,9 @@
 ### Repository Resources
 
 * [Tech Stack](Tech-Stack)
-* [Industry Standards](Industry-Standards)
-* [Best Practices](Best-Practices)
+* [Core Tech Stack]()
+* [Industry Standards]()
+* [Best Practices]()
 
 ### Help & Support
 

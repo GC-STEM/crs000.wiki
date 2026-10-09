@@ -1,8 +1,10 @@
-# {{CS-000}} Course Wiki
+# CS-000 Repository Wiki
 
-Welcome to the **{{CS-000}} Course Wiki**! Select the wiki page that best matches the information or help you need.
+Welcome to the **CS-000 Repository Wiki**! Select the wiki page that best matches the information or help you need.
 
-## Common Course Resources
+## Repository Activities
+
+## Repository Resources
 
 * [**Tech Stack**](Tech-Stack) — Learn how to setup and use the languages, platforms, frameworks, course IDE (Integrated Development Environment), and other development tools used in the course.
 
