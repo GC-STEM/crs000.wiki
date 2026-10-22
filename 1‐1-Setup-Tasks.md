@@ -120,8 +120,7 @@ Complete these steps in order. For help using a terminal, see
 
    *Already completed this setup in a previous course? Skip this step.*
 
-2. **Set up your course development environment (CDE)** on at least one
-   of the following platforms:
+2. **Set up your course development environment (CDE)** on at least one of the following platforms:
 
    - [Windows](https://github.com/GC-STEM/cs000/wiki/CDE-Setup-on-Windows)
    - [macOS](https://github.com/GC-STEM/cs000/wiki/CDE-Setup-on-macOS)
