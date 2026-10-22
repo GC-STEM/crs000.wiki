@@ -3,14 +3,14 @@
 
 ### Repository Activities
 
-* [1-1 Setup Tasks](1-1_Setup_Tasks)
-* [2-0 Activity Title](2-0_Activity_Title)
-* [3-0 Activity Title](3-0_Activity_Title)
-* [4-0 Activity Title](4-0_Activity_Title)
-* [5-0 Activity Title](5-0_Activity_Title)
-* [6-0 Activity Title](6-0_Activity_Title)
-* [7-0 Activity Title](7-0_Activity_Title)
-* [8-0 Activity Title](8-0_Activity_Title)
+* [1-1 Setup Tasks](1‐1-Setup-Tasks)
+* [2-0 Activity Title](2‐0-Activity-Title)
+* [3-0 Activity Title](3‐0-Activity-Title)
+* [4-0 Activity Title](4‐0-Activity-Title)
+* [5-0 Activity Title](5‐0-Activity-Title)
+* [6-0 Activity Title](6‐0-Activity-Title)
+* [7-0 Activity Title](7‐0-Activity-Title)
+* [8-9 Next Steps](8‐9-Next-Steps)
 
 ### Repository Resources
 
