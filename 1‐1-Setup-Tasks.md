@@ -8,6 +8,7 @@ In this activity, you will set up your **course development environment** (CDE).
 2. [Set up your development tools](#set-up-your-development-tools)
 3. [Set up your course repository](#set-up-your-course-repository)
 4. [Temporary Holding Area](#temporary-holding-area)
+5. [🛠️ 1-1 Setup Tasks](#️-1-1-setup-tasks)
 
 ## Set up your GitHub account
 
@@ -107,3 +108,47 @@ code "$HOME/Repos/cs000"
 
 > [!IMPORTANT]
 > Now that you have completed setting up your platform, perform all remaining activities in your course development environment (CDE), not on GitHub.
+
+
+## 🛠️ 1-1 Setup Tasks
+
+Complete these steps in order. For help using a terminal, see
+[Terminal Basics](https://github.com/GC-STEM/.github/wiki/Terminal-Basics).
+
+1. **Set up your GitHub account.** Follow the
+   [GitHub Setup guide](https://github.com/GC-STEM/.github/wiki/GitHub-Setup).
+
+   *Already completed this setup in a previous course? Skip this step.*
+
+2. **Set up your course development environment (CDE)** on at least one
+   of the following platforms:
+
+   - [Windows](https://github.com/GC-STEM/cs000/wiki/CDE-Setup-on-Windows)
+   - [macOS](https://github.com/GC-STEM/cs000/wiki/CDE-Setup-on-macOS)
+   - [Linux](https://github.com/GC-STEM/cs000/wiki/CDE-Setup-on-Linux)
+   - [Codio](https://github.com/GC-STEM/cs000/wiki/CDE-Setup-on-Codio)
+
+3. **Copy the course repository to your development environment.**
+
+   Copy and run the following commands in a Bash-compatible terminal
+   (Git Bash on Windows).
+
+   <!-- ci:command-test id=clone-course-repo fixture=empty-repos expect=repo -->
+   ```bash
+   mkdir -p "$HOME/Repos"
+   git clone --origin upstream https://github.com/GC-STEM/cs000.git "$HOME/Repos/cs000"
+   cd "$HOME/Repos/cs000"
+   ```
+
+4. **Create a private copy of the course repository in your GitHub account.**
+
+   In the same terminal, copy and run the following commands.
+   The first command stars the GC-STEM repository so you can find it
+   later. The second creates your private repository.
+
+   <!-- ci:command-test id=create-personal-repo fixture=existing-repo expect=repo -->
+   ```bash
+   gh api --method PUT user/starred/GC-STEM/cs000
+   gh repo create cs000 --private --source=. --remote=origin --push
+   git remote -v
+   ```
