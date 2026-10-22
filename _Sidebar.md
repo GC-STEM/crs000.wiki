@@ -21,5 +21,5 @@
 
 ### Help & Support
 
-* [Student Support](Support-Student)
-* [Faculty Support](Support-Faculty)
+* [Support for Students](Support-for-Students)
+* [Support for Faculty](Support-for-Faculty)
