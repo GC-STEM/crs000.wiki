@@ -14,7 +14,7 @@ Complete these setup steps in order.
 
 Start at the step that best describes your situation:
 
-1. [**Create your GitHub account**](https://github.com/GC-STEM/atlas/wiki/GitHub-Setup#create-a-new-github-account): I don't have a GitHub account.
+1. [**Create a GitHub account**](https://github.com/GC-STEM/atlas/wiki/GitHub-Setup#create-a-new-github-account): I don't have a GitHub account.
 
 2. [**Configure your GitHub account**](https://github.com/GC-STEM/atlas/wiki/GitHub-Setup#configure-your-github-account): I already have a GitHub account, but haven't set it for up for SNHU coursework yet.
 
