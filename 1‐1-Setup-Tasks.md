@@ -2,25 +2,58 @@
 
 In this activity, you will set up your **course development environment** (CDE). Complete these one-time setup tasks **before the end of Week 1** or before starting **Repository Activities**.
 
-## Table of Contents <!-- omit from toc -->
+Complete these setup steps in order.
 
 1. [Set up your GitHub account](#set-up-your-github-account)
-2. [Set up your development tools](#set-up-your-development-tools)
-3. [Set up your course repository](#set-up-your-course-repository)
-4. [Temporary Holding Area](#temporary-holding-area)
-5. [🛠️ 1-1 Setup Tasks](#️-1-1-setup-tasks)
+2. [Set up the STEM Computing Baseline](#set-up-the-stem-computing-baseline)
+3. [Set up your development tools](#set-up-your-development-tools)
+4. [Set up your course repository](#set-up-your-course-repository)
+5. [Temporary Holding Area](#temporary-holding-area)
 
 ## Set up your GitHub account
 
-A free, personal GitHub account is **required** for this course. You will use your GitHub account to store and manage your course repositories throughout your degree program and showcase selected projects to prospective employers.
+Start at the step that best describes your situation:
 
-To set up your GitHub account, start at the option that best describes your situation:
+1. [**Create your GitHub account**](https://github.com/GC-STEM/atlas/wiki/GitHub-Setup#create-a-new-github-account): I don't have a GitHub account.
 
-1. [**Create a GitHub account**](https://github.com/GC-STEM/.github/wiki/GitHub-Setup#create-a-new-github-account): I don't have a GitHub account.
+2. [**Configure your GitHub account**](https://github.com/GC-STEM/atlas/wiki/GitHub-Setup#configure-your-github-account): I already have a GitHub account, but haven't set it for up for SNHU coursework yet.
 
-2. [**Configure a GitHub account**](https://github.com/GC-STEM/.github/wiki/GitHub-Setup#configure-your-github-account): I already have a GitHub account, but haven't set it for up for SNHU coursework yet.
+3. [**Verify your GitHub account**](https://github.com/GC-STEM/atlas/wiki/GitHub-Setup#verify-your-github-account): I already set up my GitHub account for SNHU coursework.
 
-3. [**Verify a GitHub account**](https://github.com/GC-STEM/.github/wiki/GitHub-Setup#verify-your-github-account): I already set up my GitHub account for SNHU coursework.
+## Set up the STEM Computing Baseline
+
+Start at the step that best describes your situation:
+
+1. **Install the SCB**: I have never installed the STEM Computing Baseline (SCB) on this computer. Follow the instructions for your operating system:
+
+   - [Windows](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-Windows)
+   - [macOS](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-macOS)
+   - [Linux](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-Linux)
+
+1. **Configure the SCB**: I have installed the STEM Computing Baseline (SCB) on this computer but have not configure it for use. Follow the instructions for your operating system:
+
+   - [Windows](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-Windows)
+   - [macOS](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-macOS)
+   - [Linux](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-Linux)
+
+1. **Verify the SCB**: I have already installed the STEM Computing Baseline (SCB) on this computer and want to ensure it is correctly set up.
+
+    Copy and run the following command block to a terminal in your CDE. For help using a terminal, see [**Terminal Basics**](https://github.com/GC-STEM/atlas/wiki/Terminal-Basics).
+
+    <!-- ci:command-test id=create-personal-repo fixture=existing-repo expect=repo -->
+    ```bash
+    cd "$HOME/Repos"
+    bash --version
+    pwsh --version
+    git --version
+    gh --version
+    python -c "import sys; assert sys.version_info[:2] >= (3, 12), 'Python 3.12 or newer is required'; print(sys.version)"
+    code --version
+    git config --show-origin --get-regexp '^user\.(name|email)$'
+    gh auth status
+    ```
+
+    **Expected output**: The command block should display the versions of Bash, PowerShell, Git, GitHub CLI, Python, and VS Code, as well as your Git user configuration and GitHub authentication status.
 
 ## Set up your development tools
 
@@ -108,46 +141,3 @@ code "$HOME/Repos/cs000"
 
 > [!IMPORTANT]
 > Now that you have completed setting up your platform, perform all remaining activities in your course development environment (CDE), not on GitHub.
-
-
-## 🛠️ 1-1 Setup Tasks
-
-Complete these steps in order. For help using a terminal, see
-[Terminal Basics](https://github.com/GC-STEM/.github/wiki/Terminal-Basics).
-
-1. **Set up your GitHub account.** Follow the
-   [GitHub Setup guide](https://github.com/GC-STEM/.github/wiki/GitHub-Setup).
-
-   *Already completed this setup in a previous course? Skip this step.*
-
-2. **Set up your course development environment (CDE)** on at least one of the following platforms:
-
-   - [Windows](https://github.com/GC-STEM/cs000/wiki/CDE-Setup-on-Windows)
-   - [macOS](https://github.com/GC-STEM/cs000/wiki/CDE-Setup-on-macOS)
-   - [Linux](https://github.com/GC-STEM/cs000/wiki/CDE-Setup-on-Linux)
-   - [Codio](https://github.com/GC-STEM/cs000/wiki/CDE-Setup-on-Codio)
-
-3. **Copy the course repository to your development environment.**
-
-   Copy and run the following commands in a Bash-compatible terminal
-   (Git Bash on Windows).
-
-   <!-- ci:command-test id=clone-course-repo fixture=empty-repos expect=repo -->
-   ```bash
-   mkdir -p "$HOME/Repos"
-   git clone --origin upstream https://github.com/GC-STEM/cs000.git "$HOME/Repos/cs000"
-   cd "$HOME/Repos/cs000"
-   ```
-
-4. **Create a private copy of the course repository in your GitHub account.**
-
-   In the same terminal, copy and run the following commands.
-   The first command stars the GC-STEM repository so you can find it
-   later. The second creates your private repository.
-
-   <!-- ci:command-test id=create-personal-repo fixture=existing-repo expect=repo -->
-   ```bash
-   gh api --method PUT user/starred/GC-STEM/cs000
-   gh repo create cs000 --private --source=. --remote=origin --push
-   git remote -v
-   ```
