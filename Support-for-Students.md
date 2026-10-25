@@ -131,7 +131,7 @@ Check the existing **General Questions** posts before creating a new one. Anothe
 
 ### GitHub Discussions
 
-[**GitHub Discussions**](https://github.com/GC-STEM/cs000/discussions) are best for questions about course GitHub repositories, repository instructions, the course IDE, the Codio Virtual Desktop, and other technical processes that are shared across IT-140 sections.
+[**GitHub Discussions**](https://github.com/GC-STEM/crs000/discussions) are best for questions about course GitHub repositories, repository instructions, the course IDE, the Codio Virtual Desktop, and other technical processes that are shared across IT-140 sections.
 
 Before posting a new question, search or browse the repository's Discussions to see whether your question has already been answered. If not, start a new discussion and provide enough information for others to understand what you are trying to do and where you are having difficulty.
 

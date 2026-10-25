@@ -1,4 +1,4 @@
-# CS-000 | 1-1 Setup Tasks
+# CRS-000 | 1-1 Setup Tasks
 
 In this activity, you will set up your **course development environment** (CDE). Complete these one-time setup tasks **before the end of Week 1** or before starting **Repository Activities**.
 
@@ -63,9 +63,9 @@ Start at the step that best describes your situation:
 
 Install and configure the development tools on your own computer. You must have a publisher-supported version of your operating system and access to an administrator account to approve installations when required. You do not need to use an administrator account for your coursework after completing the setup.
 
-- [**Windows**](https://github.com/GC-STEM/cs000/wiki/Setup-Windows)
-- [**macOS**](https://github.com/GC-STEM/cs000/wiki/Setup-MacOS)
-- [**Linux**](https://github.com/GC-STEM/cs000/wiki/Setup-Linux)
+- [**Windows**](https://github.com/GC-STEM/crs000/wiki/Setup-Windows)
+- [**macOS**](https://github.com/GC-STEM/crs000/wiki/Setup-MacOS)
+- [**Linux**](https://github.com/GC-STEM/crs000/wiki/Setup-Linux)
 
 ### Remote development environment
 
@@ -99,8 +99,8 @@ Run the following commands in a Bash terminal (**Git Bash** on Windows).
 <!-- ci:command-test id=clone-course-repo fixture=empty-repos expect=repo -->
 ```bash
 mkdir -p "$HOME/Repos"
-git clone --origin upstream https://github.com/GC-STEM/cs000.git "$HOME/Repos/cs000"
-cd "$HOME/Repos/cs000"
+git clone --origin upstream https://github.com/GC-STEM/crs000.git "$HOME/Repos/crs000"
+cd "$HOME/Repos/crs000"
 git remote -v
 ```
 
@@ -112,9 +112,9 @@ Use the [GitHub CLI](https://docs.github.com/en/github-cli/github-cli/about-gith
 
 <!-- ci:command-test id=create-personal-repo fixture=existing-repo expect=repo -->
 ```bash
-cd "$HOME/Repos/cs000"
-gh api --method PUT user/starred/GC-STEM/cs000
-gh repo create cs000 --private --source=. --remote=origin --push
+cd "$HOME/Repos/crs000"
+gh api --method PUT user/starred/GC-STEM/crs000
+gh repo create crs000 --private --source=. --remote=origin --push
 git remote -v
 ```
 
@@ -126,7 +126,7 @@ Run the following commands to [**follow GC-STEM**](https://docs.github.com/en/ge
 
 <!-- ci:command-test id=connect-with-gc-stem fixture=existing-repo expect=repo -->
 ```bash
-cd "$HOME/Repos/cs000"
+cd "$HOME/Repos/crs000"
 gh api graphql -f query='mutation($id:ID!){followOrganization(input:{organizationId:$id}){id}}' -f id="$(gh api orgs/GC-STEM --jq .node_id)"
 ```
 
@@ -136,7 +136,7 @@ gh api graphql -f query='mutation($id:ID!){followOrganization(input:{organizatio
 
 <!-- ci:command-test id={{unique-descriptive-test-name}} fixture={{empty-repos|existing-repo}} expect={{repo|part-a}} -->
 ```bash
-code "$HOME/Repos/cs000"
+code "$HOME/Repos/crs000"
 ```
 
 > [!IMPORTANT]

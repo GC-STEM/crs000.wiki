@@ -1,6 +1,6 @@
-# CS-000 Repository Wiki
+# CRS-000 Repository Wiki
 
-Welcome to the **CS-000 Repository Wiki**! Select the wiki page that best matches the information or help you need.
+Welcome to the **CRS-000 Repository Wiki**! Select the wiki page that best matches the information or help you need.
 
 ## Repository Activities
 
