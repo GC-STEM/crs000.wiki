@@ -5,7 +5,7 @@ In this activity, you will set up your **course development environment** (CDE).
 Complete these setup steps in order.
 
 1. [Set up your GitHub account](#set-up-your-github-account)
-2. [Set up the STEM Computing Baseline](#set-up-the-stem-computing-baseline)
+2. [Set up the Course Development Environment](#set-up-the-course-development-environment)
 3. [Set up your development tools](#set-up-your-development-tools)
 4. [Set up your course repository](#set-up-your-course-repository)
 5. [Temporary Holding Area](#temporary-holding-area)
@@ -20,7 +20,7 @@ Start at the step that best describes your situation:
 
 3. [**Verify your GitHub account**](https://github.com/GC-STEM/atlas/wiki/GitHub-Setup#verify-your-github-account): I already set up my GitHub account for SNHU coursework.
 
-## Set up the STEM Computing Baseline
+## Set up the Course Development Environment
 
 Start at the step that best describes your situation:
 
