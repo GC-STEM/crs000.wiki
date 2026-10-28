@@ -1,11 +1,11 @@
 # CRS-000 | 1-1 Setup Tasks
 
-In this activity, you will set up your **course development environment** (CDE). Complete these one-time setup tasks **before the end of Week 1** or before starting **Repository Activities**.
+In this activity, you will set up your **course-specific overlay** (CSO). Complete these one-time setup tasks **before the end of Week 1** or before starting **Repository Activities**.
 
 Complete these setup steps in order.
 
 1. [Set up your GitHub account](#set-up-your-github-account)
-2. [Set up the Course Development Environment](#set-up-the-course-development-environment)
+2. [Set up the Course-specific overlay](#set-up-the-course-development-environment)
 3. [Set up your development tools](#set-up-your-development-tools)
 4. [Set up your course repository](#set-up-your-course-repository)
 5. [Temporary Holding Area](#temporary-holding-area)
@@ -20,25 +20,25 @@ Start at the step that best describes your situation:
 
 3. [**Verify your GitHub account**](https://github.com/GC-STEM/atlas/wiki/GitHub-Setup#verify-your-github-account): I already set up my GitHub account for SNHU coursework.
 
-## Set up the Course Development Environment
+## Set up the Course-specific overlay
 
 Start at the step that best describes your situation:
 
-1. **Install the SCB**: I have never installed the STEM Computing Baseline (SCB) on this computer. Follow the instructions for your operating system:
+1. **Install the SOE**: I have never installed the Standard Operating Environment (SOE) on this computer. Follow the instructions for your operating system:
 
-   - [Windows](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-Windows)
-   - [macOS](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-macOS)
-   - [Linux](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-Linux)
+   - [Windows](https://github.com/GC-STEM/atlas/wiki/SOE-Setup-on-Windows)
+   - [macOS](https://github.com/GC-STEM/atlas/wiki/SOE-Setup-on-macOS)
+   - [Linux](https://github.com/GC-STEM/atlas/wiki/SOE-Setup-on-Linux)
 
-1. **Configure the SCB**: I have installed the STEM Computing Baseline (SCB) on this computer but have not configure it for use. Follow the instructions for your operating system:
+1. **Configure the SOE**: I have installed the Standard Operating Environment (SOE) on this computer but have not configure it for use. Follow the instructions for your operating system:
 
-   - [Windows](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-Windows)
-   - [macOS](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-macOS)
-   - [Linux](https://github.com/GC-STEM/atlas/wiki/SCB-Setup-on-Linux)
+   - [Windows](https://github.com/GC-STEM/atlas/wiki/SOE-Setup-on-Windows)
+   - [macOS](https://github.com/GC-STEM/atlas/wiki/SOE-Setup-on-macOS)
+   - [Linux](https://github.com/GC-STEM/atlas/wiki/SOE-Setup-on-Linux)
 
-1. **Verify the SCB**: I have already installed the STEM Computing Baseline (SCB) on this computer and want to ensure it is correctly set up.
+1. **Verify the SOE**: I have already installed the Standard Operating Environment (SOE) on this computer and want to ensure it is correctly set up.
 
-    Copy and run the following command block to a terminal in your CDE. For help using a terminal, see [**Terminal Basics**](https://github.com/GC-STEM/atlas/wiki/Terminal-Basics).
+    Copy and run the following command block to a terminal in your CSO. For help using a terminal, see [**Terminal Basics**](https://github.com/GC-STEM/atlas/wiki/Terminal-Basics).
 
     <!-- ci:command-test id=create-personal-repo fixture=existing-repo expect=repo -->
     ```bash
@@ -57,7 +57,7 @@ Start at the step that best describes your situation:
 
 ### Check your personal course repository
 
-After installing and configuring the SCB, check whether you already have a `crs000` repository. An accidental fork can be recovered without deleting your Git history. **Do not fork the course repository:** forks of the public course repository are public and cannot be made private while they remain forks.
+After installing and configuring the SOE, check whether you already have a `crs000` repository. An accidental fork can be recovered without deleting your Git history. **Do not fork the course repository:** forks of the public course repository are public and cannot be made private while they remain forks.
 
 Run the following commands in a **Bash terminal** (**Git Bash** on Windows).
 
@@ -149,7 +149,7 @@ Confirm `fork: false` and `private: true` before continuing. If the CLI does not
 
 ## Set up your development tools
 
-{{SME TODO: Add overview of available course development environments. }}
+{{SME TODO: Add overview of available course-specific overlays. }}
 
 ### Local development environment
 
@@ -179,7 +179,7 @@ These tools are generally better for **temporary or occasional use** than regula
 
 A [**GitHub repository**](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories) stores your course files and tracks changes to them. In this phase of the setup tasks, you will create or reuse two connected copies: one
 
-1. In your course development environment (CDE)
+1. In your course-specific overlay (CSO)
 2. In your personal GitHub account.
 
 Run the following commands in a Bash terminal (**Git Bash** on Windows).
@@ -325,4 +325,4 @@ code "$HOME/Repos/crs000"
 ```
 
 > [!IMPORTANT]
-> Now that you have completed setting up your platform, perform all remaining activities in your course development environment (CDE), not on GitHub.
+> Now that you have completed setting up your platform, perform all remaining activities in your course-specific overlay (CSO), not on GitHub.
