@@ -53,7 +53,7 @@ Start at the step that best describes your situation:
     gh auth status
     ```
 
-    **Expected output**: The command block should display the versions of Bash, PowerShell, Git, GitHub CLI, Python, and VS Code, as well as your Git user configuration and GitHub authentication status.
+    **Expected Output**. The command block should display the versions of Bash, PowerShell, Git, GitHub CLI, Python, and VS Code, as well as your Git user configuration and GitHub authentication status.
 
 ### Check your personal course repository
 
