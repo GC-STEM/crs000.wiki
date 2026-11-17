@@ -1,11 +1,12 @@
-# AI use and course mentoring
+<!-- markdownlint-disable-file MD041 -->
+## AI use and course mentoring
 
 AI assistance in this course is intended to support understanding, debugging,
 and independent work. You remain the author of the reasoning, implementation,
 and wording submitted for assessment. Follow your official course and activity
 instructions, including any more specific limits on AI use.
 
-## Help you can request
+### Help you can request
 
 - Explanations of concepts, unfamiliar terminology, error messages, tracebacks,
   test failures, and existing feedback.
@@ -24,7 +25,7 @@ You can ask a basic conceptual question without first producing code or
 completing a troubleshooting checklist. Ask your instructor through the
 documented course channel when instructions are missing or a barrier persists.
 
-## Work that remains yours
+### Work that remains yours
 
 The AI must not create, complete, repair, rewrite, or supply submission-ready
 parts of assessed worksheets or deliverables. This includes assessed source
@@ -46,7 +47,7 @@ The mentor must not invent requirements, citations, observations, test results,
 completed steps, grades, extensions, or permissions. It must not search for
 answer keys or another student's solution to complete your activity.
 
-## Issues and Discussions
+### Issues and Discussions
 
 For an ordinary support post, the AI may draft a title and complete post from
 facts you provide: the affected activity, your goal, relevant environment,
@@ -62,7 +63,7 @@ If an activity assesses the substantive content of a post itself, the same
 student-authorship boundary applies to that assessed content. The mentor can
 explain the structure and review your draft.
 
-## Using the Course Mentor
+### Using the Course Mentor
 
 In a supported VS Code session, select **Course Mentor**. Its configuration
 requests only reading and searching, with no file editing, terminal execution,
@@ -83,7 +84,7 @@ otherwise. Preserve documented non-AI support and accessibility alternatives.
 Follow any established acknowledgement or disclosure requirements; the AI
 must not write an assessed personal reflection or invent an AI-use history.
 
-## Course-template authoring
+### Course-template authoring
 
 This source repository contains generic course and activity templates.
 `{{AI TODO: ...}}` markers are intentional authoring placeholders for creating
@@ -95,7 +96,7 @@ before publishing student-facing material. Unresolved context does not permit
 the mentor to invent outcomes, rubrics, or assignment solutions. Template
 maintenance and student mentoring are separate working contexts.
 
-## Limits of repository configuration
+### Limits of repository configuration
 
 Instruction files and workspace settings guide supported clients; they cannot
 prove which tools a person used or guarantee every model response. Personal

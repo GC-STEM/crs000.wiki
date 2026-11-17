@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-file MD041 -->
 # CRS-000 Repository Wiki
 
 Welcome to the **CRS-000 Repository Wiki**! Select the wiki page that best matches the information or help you need.
