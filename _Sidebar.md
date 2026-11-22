@@ -5,7 +5,7 @@
 
 ### Setup Tasks
 
-- [GitHub](https://github.com/GC-STEM/SOE/wiki/GitHub-Setup)
+- [GitHub](https://github.com/GC-STEM/soe/wiki/GitHub-Setup)
 - Course Computing Environment
   - [Windows](CCE-Setup-on-Windows)
   - [MacOS](CCE-Setup-on-macOS)
@@ -25,13 +25,13 @@
 
 ### Common Resources
 
-- [SDLC Overview](https://github.com/GC-STEM/SOE/wiki/SDLC-Overview)
-- [Diagrams](https://github.com/GC-STEM/SOE/wiki/Diagrams)
-- [Pseudocode](https://github.com/GC-STEM/SOE/wiki/Pseudocode)
-- [Terminal Basics](https://github.com/GC-STEM/SOE/wiki/Terminal-Basics)
+- [SDLC Overview](https://github.com/GC-STEM/soe/wiki/SDLC-Overview)
+- [Diagrams](https://github.com/GC-STEM/soe/wiki/Diagrams)
+- [Pseudocode](https://github.com/GC-STEM/soe/wiki/Pseudocode)
+- [Terminal Basics](https://github.com/GC-STEM/soe/wiki/Terminal-Basics)
 
 ### Help & Support
 
-- [Course Mentor](https://github.com/GC-STEM/SOE/wiki/Course-Mentor)
+- [Course Mentor](https://github.com/GC-STEM/soe/wiki/Course-Mentor)
 - [Support for Students](Support-for-Students)
 - [Support for Faculty](Support-for-Faculty)

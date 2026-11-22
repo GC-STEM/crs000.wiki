@@ -14,11 +14,11 @@ Complete these setup steps in order.
 
 Start at the step that best describes your situation:
 
-1. [**Create a GitHub account**](https://github.com/GC-STEM/SOE/wiki/GitHub-Setup#create-a-new-github-account): I don't have a GitHub account.
+1. [**Create a GitHub account**](https://github.com/GC-STEM/soe/wiki/GitHub-Setup#create-a-new-github-account): I don't have a GitHub account.
 
-2. [**Configure your GitHub account**](https://github.com/GC-STEM/SOE/wiki/GitHub-Setup#configure-your-github-account): I already have a GitHub account, but haven't set it for up for SNHU coursework yet.
+2. [**Configure your GitHub account**](https://github.com/GC-STEM/soe/wiki/GitHub-Setup#configure-your-github-account): I already have a GitHub account, but haven't set it for up for SNHU coursework yet.
 
-3. [**Verify your GitHub account**](https://github.com/GC-STEM/SOE/wiki/GitHub-Setup#verify-your-github-account): I already set up my GitHub account for SNHU coursework.
+3. [**Verify your GitHub account**](https://github.com/GC-STEM/soe/wiki/GitHub-Setup#verify-your-github-account): I already set up my GitHub account for SNHU coursework.
 
 ## Set up the course environment
 
@@ -26,19 +26,19 @@ Start at the step that best describes your situation:
 
 1. **Install the SOE**: I have never installed the Standard Operating Environment (SOE) on this computer. Follow the instructions for your operating system:
 
-   - [Windows](https://github.com/GC-STEM/SOE/wiki/SOE-Setup-on-Windows)
-   - [macOS](https://github.com/GC-STEM/SOE/wiki/SOE-Setup-on-macOS)
-   - [Linux](https://github.com/GC-STEM/SOE/wiki/SOE-Setup-on-Linux)
+   - [Windows](https://github.com/GC-STEM/soe/wiki/soe-Setup-on-Windows)
+   - [macOS](https://github.com/GC-STEM/soe/wiki/soe-Setup-on-macOS)
+   - [Linux](https://github.com/GC-STEM/soe/wiki/soe-Setup-on-Linux)
 
 1. **Configure the SOE**: I have installed the Standard Operating Environment (SOE) on this computer but have not configure it for use. Follow the instructions for your operating system:
 
-   - [Windows](https://github.com/GC-STEM/SOE/wiki/SOE-Setup-on-Windows)
-   - [macOS](https://github.com/GC-STEM/SOE/wiki/SOE-Setup-on-macOS)
-   - [Linux](https://github.com/GC-STEM/SOE/wiki/SOE-Setup-on-Linux)
+   - [Windows](https://github.com/GC-STEM/soe/wiki/soe-Setup-on-Windows)
+   - [macOS](https://github.com/GC-STEM/soe/wiki/soe-Setup-on-macOS)
+   - [Linux](https://github.com/GC-STEM/soe/wiki/soe-Setup-on-Linux)
 
 1. **Verify the SOE**: I have already installed the Standard Operating Environment (SOE) on this computer and want to ensure it is correctly set up.
 
-    Copy and run the following command block to a terminal in your CSO. For help using a terminal, see [**Terminal Basics**](https://github.com/GC-STEM/SOE/wiki/Terminal-Basics).
+    Copy and run the following command block to a terminal in your CSO. For help using a terminal, see [**Terminal Basics**](https://github.com/GC-STEM/soe/wiki/Terminal-Basics).
 
     <!-- ci:command-test id=create-personal-repo fixture=existing-repo expect=repo -->
     ```bash

@@ -6,7 +6,7 @@ This section provides instructions for preparing your Windows system for the Cou
 
 ### Switch out of S Mode
 
-1. **Windows Edition**. Windows 10 or 11, any edition **not "in S Mode"**. [What's this?](https://support.microsoft.com/windows/experience/platform-variants/windows-10-and-windows-11-in-s-mode-faq) [How to check?](https://github.com/GC-STEM/SOE/wiki/Troubleshoot-Win#verification-check-for-s-mode) [How to fix?](https://support.microsoft.com/windows/experience/platform-variants/switching-out-of-s-mode-in-windows)
+1. **Windows Edition**. Windows 10 or 11, any edition **not "in S Mode"**. [What's this?](https://support.microsoft.com/windows/experience/platform-variants/windows-10-and-windows-11-in-s-mode-faq) [How to check?](https://github.com/GC-STEM/soe/wiki/Troubleshoot-Win#verification-check-for-s-mode) [How to fix?](https://support.microsoft.com/windows/experience/platform-variants/switching-out-of-s-mode-in-windows)
 
 1. **Windows OS build**. **17763** or later. [What's this?]() [How to check?]() [How to fix?]().
 
@@ -215,7 +215,7 @@ pymanager exec -V:3.12 --version
 
 <!-- ci:command-test id=install-vscode-extensions fixture=empty-repos expect=repo -->
 ```powershell
-& { $soeNodeOptions = $env:NODE_OPTIONS; try { $env:NODE_OPTIONS = "$soeNodeOptions --disable-warning=DEP0169".Trim(); (Invoke-RestMethod "https://raw.githubusercontent.com/GC-STEM/SOE/main/.vscode/extensions.json").recommendations | ForEach-Object { code --install-extension $_ --force } } finally { $env:NODE_OPTIONS = $soeNodeOptions } }
+& { $soeNodeOptions = $env:NODE_OPTIONS; try { $env:NODE_OPTIONS = "$soeNodeOptions --disable-warning=DEP0169".Trim(); (Invoke-RestMethod "https://raw.githubusercontent.com/GC-STEM/soe/main/.vscode/extensions.json").recommendations | ForEach-Object { code --install-extension $_ --force } } finally { $env:NODE_OPTIONS = $soeNodeOptions } }
 ```
 
 **Expected Output**. Each command names an extension and reports that it was successfully installed or is already installed. All commands should finish without an error.
@@ -334,8 +334,8 @@ winget install --id Python.PythonInstallManager -e --source winget --accept-sour
 winget install --id Microsoft.VisualStudioCode -e --source winget --accept-source-agreements --accept-package-agreements
 $env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User')
 pymanager install 3.12 --quiet
-git clone https://github.com/GC-STEM/SOE.git "$HOME/Repos/_shared/SOE"
-(Get-Content "$HOME/Repos/_shared/SOE/.vscode/extensions.json" -Raw | ConvertFrom-Json).recommendations | ForEach-Object { code --install-extension $_ }
+git clone https://github.com/GC-STEM/soe.git "$HOME/Repos/_shared/soe"
+(Get-Content "$HOME/Repos/_shared/soe/.vscode/extensions.json" -Raw | ConvertFrom-Json).recommendations | ForEach-Object { code --install-extension $_ }
 ```
 
 ### Terminal Basics
